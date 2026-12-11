@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Painel</title>
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<main id="login" class="login">
+  <form id="lf">
+    <h1>Painel</h1>
+    <label for="pw">Senha</label>
+    <input id="pw" type="password" autocomplete="current-password" required>
+    <button class="primary" type="submit">Entrar</button>
+    <p id="lerr" role="alert"></p>
+  </form>
+</main>
+
+<div id="app" hidden>
+  <header>
+    <b id="title">Painel</b>
+    <nav>
+      <button data-tab="orders" aria-pressed="true">Pedidos</button>
+      <button data-tab="products" aria-pressed="false">Produtos</button>
+      <button data-tab="settings" aria-pressed="false">Configurações</button>
+      <button id="out">Sair</button>
+    </nav>
+  </header>
+  <p id="toast" role="status"></p>
+
+  <section id="tab-orders" class="wrap">
+    <div class="stats" id="stats"></div>
+    <div class="bar"><label for="filtro">Mostrar</label>
+      <select id="filtro"><option value="">Todos os pedidos</option><option value="novo">Novos</option><option value="pago">Pagos</option><option value="entregue">Entregues</option><option value="cancelado">Cancelados</option></select>
+    </div>
+    <div id="olist"></div>
+  </section>
+
+  <section id="tab-products" class="wrap" hidden>
+    <div class="bar"><h2>Produtos</h2><button class="primary" id="novo">Novo produto</button></div>
+    <div id="plist"></div>
+  </section>
+
+  <section id="tab-settings" class="wrap" hidden>
+    <h2>Configurações da loja</h2>
+    <form id="sf" class="form">
+      <label for="sn">Nome da loja</label><input id="sn" maxlength="40" required>
+      <label for="sd">Convite do Discord</label><input id="sd" placeholder="https://discord.gg/seucodigo">
+      <label for="sl">Logo da loja</label><input id="sl" type="file" accept="image/png,image/jpeg,image/webp">
+      <img id="slpreview" class="preview" alt="Prévia da logo" src="../assets/ceifador-logo.webp">
+      <button class="primary" type="submit">Salvar</button>
+    </form>
+    <p class="hint">A senha do painel fica no arquivo .env do servidor e não é alterada por aqui.</p>
+  </section>
+</div>
+
+<dialog id="pd">
+  <form id="pf" class="form">
+    <h2 id="pdt">Produto</h2>
+    <label for="pn">Nome</label><input id="pn" maxlength="80" required>
+    <label for="pi">Foto do produto</label><input id="pi" type="file" accept="image/png,image/jpeg,image/webp">
+    <img id="pipreview" class="preview" alt="Prévia da foto" hidden>
+    <small class="hint">PNG, JPG ou WEBP. Máximo de 2,5 MB.</small>
+    <label for="pc">Categoria</label><input id="pc" list="cl" maxlength="40" required><datalist id="cl"></datalist>
+    <label for="pp">Preço (R$)</label><input id="pp" type="number" min="0" step="0.01" required>
+    <label for="pf2">Vantagens (uma por linha, até 8)</label><textarea id="pf2" rows="4"></textarea>
+    <label for="pt">Selo (opcional, ex: PROMOÇÃO)</label><input id="pt" maxlength="20">
+    <label class="check"><input id="pa" type="checkbox"> Aparece na loja</label>
+    <div class="bar"><button type="button" id="pcancel">Cancelar</button><button class="primary" type="submit">Salvar produto</button></div>
+  </form>
+</dialog>
+<script src="admin.js"></script>
+</body>
+</html>

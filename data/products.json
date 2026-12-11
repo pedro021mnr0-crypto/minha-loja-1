@@ -1,0 +1,11 @@
+[
+  { "id": "concessionaria", "category": "SISTEMAS RP", "name": "Concessionária", "price": 49.9, "features": ["Balcão interativo", "Garagem salva", "Preços configuráveis"], "tag": "MAIS VENDIDO", "active": true },
+  { "id": "empregos", "category": "SISTEMAS RP", "name": "Sistema de empregos", "price": 39.9, "features": ["Entregador, mecânico e taxista", "Salário no jogo", "Fácil de ajustar"], "tag": "", "active": true },
+  { "id": "inventario", "category": "SISTEMAS RP", "name": "Inventário", "price": 34.9, "features": ["Limite de peso", "Troca entre jogadores", "Itens salvos"], "tag": "", "active": true },
+  { "id": "logo", "category": "ARTES", "name": "Logo do servidor", "price": 25, "features": ["Arte exclusiva", "PNG em alta qualidade", "Ícone para Discord"], "tag": "", "active": true },
+  { "id": "loading", "category": "ARTES", "name": "Tela de loading", "price": 30, "features": ["Animada", "Nome da sua cidade", "Regras na tela"], "tag": "", "active": true },
+  { "id": "banner", "category": "ARTES", "name": "Banner para Discord", "price": 20, "features": ["Arte exclusiva", "Nas cores do servidor", "Um ajuste incluso"], "tag": "", "active": true },
+  { "id": "vip-prata", "category": "VIP", "name": "VIP Prata · 30 dias", "price": 12.9, "features": ["Cargo no Discord", "Nome destacado", "Canal exclusivo"], "tag": "", "active": true },
+  { "id": "vip-ouro", "category": "VIP", "name": "VIP Ouro · 30 dias", "price": 19.9, "features": ["Tudo do Prata", "Fila prioritária", "Visual exclusivo no jogo"], "tag": "PROMOÇÃO", "active": true },
+  { "id": "otimizacao-pc", "category": "OTIMIZAÇÃO DE PC", "name": "Otimização de PC", "price": 35, "features": ["Ajustes no Windows", "Gráficos do jogo", "Atendimento no Discord"], "tag": "", "active": true }
+]

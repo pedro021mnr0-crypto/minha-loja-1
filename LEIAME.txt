@@ -1,0 +1,9 @@
+CEIFADOR STORE
+
+index.html      página da loja (abra no navegador)
+css/style.css   visual: cores, fontes, layout
+js/app.js       produtos, carrinho, busca, pedidos
+assets/         imagens (ceifador.jpg)
+
+Para mudar produtos e preços: js/app.js, lista P.
+Para colocar o Discord: js/app.js, linha LINKS, e os dois links no index.html.

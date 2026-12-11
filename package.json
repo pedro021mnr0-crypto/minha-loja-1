@@ -1,0 +1,10 @@
+{
+  "name": "ceifador-store",
+  "version": "1.0.0",
+  "description": "Loja Ceifador Store com painel de admin",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "license": "UNLICENSED",
+  "private": true
+}
