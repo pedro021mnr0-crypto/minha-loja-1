@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ceifador Store</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Poppins:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="#topo"><img class="mark" id="brand-logo" src="assets/ceifador-logo.webp" alt="Logo Ceifador"><span id="brand">CEIFADOR STORE</span></a>
+<div class="drop"><button data-menu="mc" aria-expanded="false">Categorias ▾</button><div class="menu" id="mc" hidden></div></div>
+<input id="q" type="search" placeholder="Pesquisar produtos..." aria-label="Pesquisar produtos">
+<a class="dc" href="#" target="_blank" rel="noopener">Discord</a>
+<button data-open="orders">Minhas compras</button><button data-open="help">Suporte</button>
+<button class="red" data-open="cart">Carrinho (<span id="count">0</span>)</button>
+</div></header>
+<div class="hero" id="topo"><div class="wrap"><span class="pill">PRODUTOS DIGITAIS</span>
+<h1>Compre agora<span>Ofertas selecionadas</span></h1>
+<div class="btns"><button class="red" data-go="produtos">EXPLORAR PRODUTOS →</button><button data-go="categorias">Categorias</button></div></div></div>
+<main>
+<section class="wrap" id="categorias"><div class="head"><div><h2>Categorias em destaque</h2><span class="eyebrow">Explore por categoria</span></div><div><button data-slide="-1" aria-label="Anterior">‹</button> <button data-slide="1" aria-label="Próximo">›</button></div></div><div class="rail" id="rail"></div></section>
+<section class="wrap"><div class="discord"><div><b>Entre na nossa comunidade</b><br><span style="color:var(--mute)">Novidades, suporte e atualizações em primeira mão.</span></div><a class="dc" href="#" target="_blank" rel="noopener">Discord →</a></div></section>
+<section class="wrap" id="produtos"><span class="eyebrow">PLANOS DISPONÍVEIS</span><h2>Nossos Produtos</h2><div id="list"><p>Carregando produtos...</p></div></section>
+</main>
+<footer><div class="wrap">© 2026 Ceifador Store</div></footer>
+<button class="float" data-open="help">🎧 Suporte</button>
+<dialog id="cart"><div class="row"><h2>Seu pedido</h2><button data-close>Fechar</button></div><div id="items"></div><div class="row"><span>Total no PIX</span><b class="price" id="total"></b></div>
+<label for="who">Seu usuário do Discord</label><input id="who" maxlength="60" autocomplete="off" placeholder="exemplo: ceifador123">
+<p><button class="red" id="send" style="width:100%">Enviar pedido</button></p><p id="msg" role="status">Envie o pedido e abra um ticket no Discord para pagar.</p></dialog>
+<dialog id="orders"><div class="row"><h2>Minhas compras</h2><button data-close>Fechar</button></div><div id="hist"></div></dialog>
+<dialog id="help"><div class="row"><h2>Atendimento</h2><button data-close>Fechar</button></div><ol><li>Entre no nosso servidor do Discord.</li><li>Procure o canal de tickets ou suporte.</li><li>Abra um ticket e informe o número do seu pedido.</li></ol><a class="dc" href="#" target="_blank" rel="noopener">Entrar no Discord</a></dialog>
+<script src="js/app.js"></script>
+</body>
+</html>
